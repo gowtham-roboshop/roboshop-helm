@@ -21,8 +21,8 @@ spec:
     tier: db
   ports:
     - protocol: TCP
-      port: 27017 # service port
-      targetPort: 27017 # container port
+      port: 5672# service port
+      targetPort: 5672 # container port
 ---
 apiVersion: apps/v1
 kind: StatefulSet
