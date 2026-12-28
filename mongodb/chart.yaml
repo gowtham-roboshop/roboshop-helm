@@ -1,5 +1,5 @@
 apiVersion: v2
 name: mongodb
 version: 0.1.0
-description: roboshop mongodb database
+description: roboshop mongodb database po
 appVersion: 1.0.0
