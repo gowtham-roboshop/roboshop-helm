@@ -1,0 +1,4 @@
+statefulset:
+  replicas: 1
+  imageURL: gowtham330/shipping
+  imageVersion: 1.0.0
