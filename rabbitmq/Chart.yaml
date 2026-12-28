@@ -1,5 +1,5 @@
 apiVersion: v2
-name: redis
+name: rabbitmq
 version: 0.1.0
-description: roboshop redis database two
+description: roboshop rabbitmq database two
 appVersion: 1.0.0
