@@ -52,7 +52,8 @@ spec:
         - containerPort: 5672
           name: web
         envFrom:
-        - name: rabbitmq
+        - configMapRef:
+           name: rabbitmq
         volumeMounts:
         - name: rabbitmq-data
           mountPath: /var/lib/rabbitmq # Rabbitmq database directory
