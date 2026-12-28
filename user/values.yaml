@@ -1,0 +1,5 @@
+statefulset:
+  replicas: 1
+  imageURL: gowtham330/user
+  imageVersion: 1.0.0
+ 
