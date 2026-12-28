@@ -1,6 +1,6 @@
 statefulset:
   replicas: 2
-  imageURL: gowtham/mongodb
+  imageURL: gowtham330/mongodb
   imageVersion: 1.0.0
   storage: "1Gi"
   storageClassName: "roboshop-ebs"
