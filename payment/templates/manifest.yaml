@@ -53,7 +53,7 @@ spec:
         envFrom:
         - configMapRef:
             name: payment
-        - secretRef
+        - secretRef:
             name: payment
        
 ---
