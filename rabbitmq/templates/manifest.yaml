@@ -21,7 +21,7 @@ spec:
     tier: db
   ports:
     - protocol: TCP
-      port: 5672# service port
+      port: 5672 # service port
       targetPort: 5672 # container port
 ---
 apiVersion: apps/v1
