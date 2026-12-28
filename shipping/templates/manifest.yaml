@@ -44,7 +44,7 @@ spec:
       - name: shipping
         image: "{{ .Values.statefulset.imageURL }}:{{ .Values.statefulset.imageVersion }}"
         ports:
-          containerPort: 8080
+        - containerPort: 8080
         envFrom:
         - configMapRef:
             name: shipping
