@@ -1,5 +1,5 @@
 apiVersion: v2
-name: catalogue
+name: payment
 version: 0.1.0
-description: catalogue
+description: payment
 appVersion: 1.0.0
