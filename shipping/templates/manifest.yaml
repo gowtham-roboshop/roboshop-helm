@@ -48,8 +48,8 @@ spec:
         envFrom:
         - configMapRef:
             name: shipping
-      - secretRef:
-          name: shipping
+        - secretRef:
+            name: shipping
         
 ---
 apiVersion: v1
