@@ -1,4 +1,15 @@
 apiVersion: v1
+kind: Secret
+metadata:
+  name: mysql
+  namespace: roboshop
+type: Opaque
+data:
+  MYSQL_ALLOW_EMPTY_PASSWORD: "eWVzCg=="
+
+---
+
+apiVersion: v1
 kind: Service
 metadata:
   name: mysql-headless
@@ -41,6 +52,9 @@ spec:
         ports:
         - containerPort: 3306
           name: web
+        envFrom:
+        - secretRef:
+            name: mysql
         volumeMounts:
         - name: mysql-data
           mountPath: /var/lib/mysql # Mysql database directory
